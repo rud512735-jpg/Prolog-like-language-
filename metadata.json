@@ -1,0 +1,6 @@
+{
+  "name": "Logica Studio",
+  "description": "A high-abstraction logic programming IDE for formal systems, treatises, and classical syllogisms with exact reasoning chain output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
